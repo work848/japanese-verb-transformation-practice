@@ -1,0 +1,6 @@
+{
+  "name": "Japanese Learning Assistant",
+  "description": "An offline-friendly Japanese learning assistant with verb conjugation and vocabulary tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

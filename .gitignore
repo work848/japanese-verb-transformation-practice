@@ -1,0 +1,29 @@
+# Node
+node_modules/
+
+# Electron
+release/
+out/
+
+# Build
+dist/
+build/
+
+# Java
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Env
+.env*
+!.env.example
+
+# Trae
+.trae/
+
+coverage/
